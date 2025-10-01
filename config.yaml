@@ -1,0 +1,25 @@
+routes:
+  - path: /api/rest/projekte
+    code: 404
+    response: "Not Available"
+    content_type: text
+
+  - path: /api/widgets
+    code: 200
+    response: '{"widgets": [{"id": 1, "name": "Widget A"}, {"id": 2, "name": "Widget B"}]}'
+    content_type: json
+
+  - path: /api/status
+    response: "OK"
+    # code defaults to 200
+    # content_type defaults to json
+
+  - path: /error
+    code: 500
+    response: "Internal Server Error"
+    content_type: text
+
+  - path: /health
+    code: 200
+    response: "healthy"
+    content_type: text
